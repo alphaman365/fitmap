@@ -1,0 +1,16 @@
+{
+  "name": "ফিটমাপ — BMI ও BMR",
+  "short_name": "ফিটমাপ",
+  "description": "BMI, BMR, স্বাস্থ্যকর ওজন আর দৈনিক ক্যালরি — বাংলায়",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0fdf9",
+  "theme_color": "#0e7490",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
